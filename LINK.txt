@@ -1,0 +1,10 @@
+TRI EL INFLUENCE — web stranica
+
+Lokalno (dev server):  http://localhost:3010/
+Status:                NIJE OBJAVLJENO (čeka odobrenje; nema GitHub repoa ni Pages)
+
+Planirano nakon odobrenja:
+  Repo:  https://github.com/artme-nx/tri-el-influence
+  Live:  https://artme-nx.github.io/tri-el-influence/
+
+Zadnja izmjena: 11. 12. 2026.
