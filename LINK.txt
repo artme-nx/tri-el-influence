@@ -1,10 +1,8 @@
 TRI EL INFLUENCE — web stranica
 
-Lokalno (dev server):  http://localhost:3010/
-Status:                NIJE OBJAVLJENO (čeka odobrenje; nema GitHub repoa ni Pages)
+Live:      https://artme-nx.github.io/tri-el-influence/
+Repo:      https://github.com/artme-nx/tri-el-influence
+Lokalno:   http://localhost:3010/ (npm run dev -- -p 3010)
 
-Planirano nakon odobrenja:
-  Repo:  https://github.com/artme-nx/tri-el-influence
-  Live:  https://artme-nx.github.io/tri-el-influence/
-
-Zadnja izmjena: 11. 12. 2026.
+Objavljeno: 11. 12. 2026. (GitHub Pages, gh-pages branch; ponovna objava: npm run deploy)
+Napomena: kontakt forma još nema Web3Forms ključ — dok ga nema, upućuje na e-mail i telefon.
